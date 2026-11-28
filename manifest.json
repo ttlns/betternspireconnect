@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Better NspireConnect",
+  "version": "1.0.0",
+  "description": "Attempts to patch tinspireconnect to support alternative platforms and browsers.",
+  "content_scripts": [
+    {
+      "matches": ["*://nspireconnect.ti.com/*"],
+      "js": ["jszip.min.js","content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
